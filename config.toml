@@ -5,7 +5,7 @@ theme = 'minimal'
 enableRobotsTXT = true
 
 [params]
-  description = "AI 工具导航站 - 精选 86+ 款 AI 工具评测、分类导航与使用指南，覆盖编程、写作、设计、语音合成等全场景"
+  description = "AI 工具导航站 - 精选 85+ 款 AI 工具评测、分类导航与使用指南，覆盖编程、写作、设计、语音合成等全场景"
   keywords = "AI工具, 人工智能, 工具评测, 编程助手, 语音合成, 工具导航, 在线工具"
   author = "AI Toolkit"
 

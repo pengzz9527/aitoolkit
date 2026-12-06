@@ -156,3 +156,5 @@ chrome-devtools stop
 - 跨浏览器 E2E 团队：与 Playwright MCP 互补安装，别二选一
 
 > ⚠️ 提示：生产环境调试前请确认 Agent 使用的浏览器实例不含敏感登录态；HAR / Console 中可能携带密钥与 session token，团队使用建议配 DLP 类网关或最小权限账号。
+
+📌 想了解更多 AI 工具与智能体推荐？浏览本站 [全部 85 款在线 AI 工具 →](/tools/)

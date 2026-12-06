@@ -167,3 +167,5 @@ Agent 会自动编排：`code-to-design` 内部链式调 `extract-static-html` �
 - 要求数据不出域 / 纯本地工作流的团队：了解即可，Stitch 云服务是硬依赖
 
 > ⚠️ 提示：Stitch API Key 有调用额度与权限管理，团队使用建议走 Google Cloud 项目级配额；把 skill 用于生产代码前，先跑一遍它自带的校验脚本（scripts/ 目录），别跳过。
+
+📌 想了解更多 AI 工具与智能体推荐？浏览本站 [全部 85 款在线 AI 工具 →](/tools/)
