@@ -139,3 +139,5 @@ HyperFrames 最聪明的设计是**选对了抽象层**：不卷视频生成底�
 - **最佳姿势**：代理 skill 写场景 + `npx hyperframes preview` 实时预览 + 本地 render 交付；批量素材进 CI 用 Docker 渲染；要 Remake/顶配模型再上 Pro
 
 *本文基于 2026 年 12 月 16 日的公开信息（GitHub 仓库 README、官网 hyperframes.studio、官方 FAQ 与 Trending 榜单）撰写；星标数与积分/定价政策以官网实时状态为准。*
+
+📌 想了解更多 AI 工具与智能体推荐？浏览本站 [全部 85 款在线 AI 工具 →](/tools/)

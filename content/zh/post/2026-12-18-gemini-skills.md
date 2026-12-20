@@ -140,3 +140,5 @@ gemini-skills 最聪明的设计有两个：一是**用官方评测数字（87%/
 - **最佳姿势**：Claude Code/Codex 项目里装 `gemini-api-dev` + 实时应用加 `gemini-live-api-dev`；CI 场景用 `gemini-api-cli` 技能写 shell 调用
 
 *本文基于 2026 年 12 月 18 日的公开信息（GitHub 仓库 README、Google 开发者博客、ai.google.dev 官方文档与 GitHub Trending 榜单）撰写；星标数与模型/技能命名以仓库实时状态为准。*
+
+📌 想了解更多 AI 工具与智能体推荐？浏览本站 [全部 85 款在线 AI 工具 →](/tools/)
