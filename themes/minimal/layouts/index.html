@@ -49,6 +49,19 @@
         </div>
       </section>
 
+      {{/* ===== 最新内容内链（数据驱动，自动更新） ===== */}}
+      {{ $featuredGuides := (where .Site.RegularPages "Type" "guides").ByDate | last 3 }}
+      {{ $featuredReviews := (where .Site.RegularPages "Type" "reviews").ByDate | last 2 }}
+      {{ if or $featuredGuides $featuredReviews }}
+      <section class="home-featured">
+        <h2>📚 最新指南与评测</h2>
+        <ul>
+          {{ range $featuredGuides.Reverse }}<li><a href="{{ .Permalink }}">{{ .Title }}</a></li>{{ end }}
+          {{ range $featuredReviews.Reverse }}<li><a href="{{ .Permalink }}">{{ .Title }}</a></li>{{ end }}
+        </ul>
+      </section>
+      {{ end }}
+
       {{/* ===== Tools grouped by category ===== */}}
       {{ $toolPages := where .Site.Pages "Type" "tools" }}
       {{ range $name, $taxonomy := .Site.Taxonomies.categories }}

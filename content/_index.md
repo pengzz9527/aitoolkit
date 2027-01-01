@@ -14,6 +14,8 @@ keywords: ["在线工具", "AI工具", "免费在线工具", "JSON格式化", "A
 
 - [**2026年AI搜索工具实测对比**](/reviews/ai-search-tools-2026/) — Perplexity、秘塔AI、天工AI 深度横评
 - [**ChatGPT vs Claude 2026实测**](/reviews/chatgpt-vs-claude-2026/) — 双巨头全面对比，一张表看懂
+- [**用AI做2027年度预算**](/guides/ai-2027-annual-budget-guide/) — 收支盘点、月度现金流表、sinking fund 与年终奖分流（跨年特辑）
+- [**用AI定2027年度计划**](/guides/ai-2027-new-year-goal-plan-guide/) — 新年决心拆解 + 90天执行 + 季度复盘（跨年特辑）
 - [**零代码AI编程实战教程**](/guides/ai-no-code-programming/) — 不懂代码也能用AI做工具
 - [**AI副业入门 5 个方法**](/guides/ai-side-hustle-2026/) — 月入 1000-5000 实操指南
 - [**AI求职面试指南**](/guides/ai-job-hunting-guide/) — 用AI优化简历、模拟面试、研究公司
